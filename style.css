@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(219, 191, 191);
+    margin: 0%;
+    padding: 0%;
+    border-left: 20px solid rgb(99, 59, 59);
+    border-right: 20px solid rgb(99, 59, 59);
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: rgb(99, 59, 59);
+    align-items: center;
+   
+}
+
+img{
+    width: 150px;
+    height: 80px;
+    border-radius: 50%;
+}
+h1{
+    color: rgb(219, 191, 191);
+    background-color:  rgb(99, 59, 59);
+}
+.factu{
+    border: 2px rgb(114, 55, 55) solid;
+    width: 40%;
+    background-color: rgb(167, 130, 115);
+    color: white;
+    border-radius: 15%;
+   
+}
+
+span{
+    background-color: rgb(199, 168, 161);
+    border: 2px rgb(46, 11, 11) solid;
+}
+
+.factu div{
+    width: 100%;
+    text-align: center;
+}
+
+button{
+    background-color: rgb(139, 95, 77);
+    height: 40px;
+    color:white;
+    border-radius: 20%;
+}
+
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.fofo{
+    display: block;
+    text-align: center;
+    background-color: rgb(99, 59, 59);
+    color: rgb(219, 191, 191);
+}
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgb(99, 59, 59);
+    color: rgb(219, 191, 191);
+}
+

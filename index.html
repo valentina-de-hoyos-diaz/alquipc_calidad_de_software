@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Val's pc</title>
+    <link rel="shortcut icon" href="Kitty.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<center><body>
+    <div class="header">
+        <div><img src="Kitty.jpeg" alt=""></div>
+        <div><h1>ALQUIPC</h1></div>
+    </div>
+    <div>
+        <h1>Bienvenido estimado cliente a ALQUIPC El mejor lugar para alquilar un pc!</h1>
+        <div class="factu">
+        <form action=""><br/>
+            <label for="">Nombre del estimado cliente:</label> 
+            <input type="text" id="nombre" placeholder="valentina" required pattern="[a-zA-Z\s]+"> <br/><br/>
+
+            <label for="">Teléfono del estimado cliente:</label> 
+            <input type="number" id="telefono" placeholder="123456789"> <br/><br/> 
+
+            <label for="">Correo del estimado cliente:</label> 
+            <input type="email" id="correo" placeholder="val@gmail.com"> <br/><br/> 
+
+            <label for="">Tipos de servicios ofrecidos:</label> 
+            <select id="tipoServicio" >
+            <option value="op0">--Seleccione servicio --</option>
+            <option value="op1">Dentro de la ciudad</option>
+            <option value="op2">Fuera de la ciudad</option>
+            <option value="op2">Dentro del establecimiento</option>
+            </select><br/><br/> 
+
+            <label for="">Número de equipos que desea alquilar:</label> 
+            <input type="number" id="numeroEquipos"> <br/><br/>
+
+            <label for="">Número de días que desea alquilar:</label> 
+            <input type="number" id="numeroDias"> <br/><br/>
+
+            <label for="">Número de días adicionales que desea alquilar:</label> 
+            <input type="number" id="diasAdicionales"> <br/><br/>
+
+            <button type="submit" onclick="formulario(event)">Ver total</button><br>
+            </div><br/><br>
+
+        </form>
+    </div>
+
+    <div>
+        <h1>Factura Alquipc</h1>
+        <div class="factu">
+            <div >
+                <br/>
+                <label for="">Id del cliente:</label> 
+                <span id="identificador"></span><br/>
+            </div>
+            <div >
+                <label for="">Nombre del cliente:</label> 
+                <span id="nombreCliente"></span> <br/><br/>
+            </div>
+            <div >
+                <label for="">Telefono del cliente:</label> 
+                <span id="telefonoCliente"></span> <br/><br/>
+            </div>
+            <div >
+                <label for="">Correo del cliente:</label> 
+                <span id="correoCliente"></span> <br/><br/>
+                <hr>
+            </div>
+            <div >
+                <label for="">Tipo de servicio seleccionada:</label> 
+                <span id="Servicio"></span> <br/><br/>
+            </div>
+            <div >
+                <label for="">Número de equipos:</label> 
+                <span id="cantidadEquipos"></span> <br/><br/>
+            </div>
+            <div >
+                <label for="">Número de días iniciales:</label> 
+                <span id="cantidadDias"></span> <br/><br/>
+            </div>
+             <div >
+                <label for="">Valor del alquiler:</label> 
+                <span id="valorAlquiler"></span> <br/><br/>
+            </div>
+            <div >
+                <label for="">Número de días adicionales:</label> 
+                <span id="Adicionales"></span> <br/><br/>
+            </div>
+             <div >
+                <label for="">Valor de días iniciales:</label> 
+                <span id="valorAdicional"></span> <br/><br/>
+            </div>
+            <div >
+                <label for="">Descuento:</label> 
+                <span id="descuento"></span> <br/><br/>
+            </div>
+            <div >
+                <label for="">Total a pagar:</label> 
+                <span id="totalPago"></span> <br/><br/>
+                <hr>
+            </div>
+            <div >
+                <p>Factura generada por estudiante del SENA</p>
+            </div>
+            <div >
+                <p>Gracias por utilizar nuestros servicios</p>
+            </div>
+            <div>
+
+        </div></center></br>
+
+        <footer>
+            <div class="fofo">
+                <div class="footer">
+                    <div>
+                        <p>Correo: alquipc.colombia@gmail.com</p>
+                    </div>
+                    <div>
+                        <p>Celular: 3052225015</p>
+                    </div>
+                    <div>
+                        <p>Ubicación: Centro Comercial Monterrey, local 349</p>
+                    </div>
+                </div>
+                <div>
+                    <p>Estudiante: Valentina De Hoyos Díaz</p>
+                </div>
+            </div>
+        </footer>
+
+<script src="script.js"></script>    
+</body></center>
+</html>
